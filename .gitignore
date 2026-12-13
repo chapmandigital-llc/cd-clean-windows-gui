@@ -1,0 +1,6 @@
+# Shortcuts embed this PC's name and full paths; the app recreates its own
+# shortcut on first launch of ChapmanDigital_LLC-Clean-Windows-GUI.cmd.
+*.lnk
+
+# Exported reports (Export CSV... / -PassThru | Export-Csv)
+*.csv

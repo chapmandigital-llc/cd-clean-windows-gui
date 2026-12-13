@@ -1,0 +1,13 @@
+# CD-Clean-Windows-GUI - paths the cleaner must never touch
+# Author: Chapman Digital LLC
+#
+# One file or folder per line. A folder protects everything inside it.
+# Lines starting with # and blank lines are ignored.
+# %VARIABLES% work, so the same list works on any PC, e.g.:
+#
+#   %TEMP%\MyInstallerFiles
+#   %LOCALAPPDATA%\Google\Chrome\User Data\Profile 2\Cache
+#   C:\Windows\Temp\KeepThis.log
+#
+# Add your own lines below (remove the # to activate an example):
+
